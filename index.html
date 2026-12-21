@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Registration Form</h1>
+    <p>Enter Your Details</p>
+
+    <form id="studentForm">
+
+        <label>Student Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Age</label>
+        <input type="number" id="age" placeholder="Enter your age" required>
+
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>City</label>
+        <input type="text" id="city" placeholder="Enter your city" required>
+
+        <button type="submit">Submit Details</button>
+
+    </form>
+
+    <div id="result" class="result" style="display:none;">
+
+        <h2>Student Details</h2>
+
+        <p><b>Name:</b> <span id="displayName"></span></p>
+        <p><b>Age:</b> <span id="displayAge"></span></p>
+        <p><b>Email:</b> <span id="displayEmail"></span></p>
+        <p><b>City:</b> <span id="displayCity"></span></p>
+
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

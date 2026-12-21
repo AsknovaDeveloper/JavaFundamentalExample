@@ -8,7 +8,7 @@ void main() {
         // Creating Object
         Student student = new Student();
 
-        System.out.print("Enter Customername: ");
+        /*System.out.print("Enter Customername: ");
         String name = sc.nextLine();
         System.out.print("Enter Customerage: ");
         int age = sc.nextInt();
@@ -22,7 +22,7 @@ void main() {
         System.out.println("--- Student Details ---");
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
-        System.out.println("Address: " + address);
+        System.out.println("Address: " + address); */
 
 
 
