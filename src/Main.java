@@ -4,16 +4,52 @@ void main() {
     // student details program module 2
 
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter name: ");
+
+        // Creating Object
+        Student student = new Student();
+
+        System.out.print("Enter Customername: ");
         String name = sc.nextLine();
-        System.out.print("Enter age: ");
+        System.out.print("Enter Customerage: ");
         int age = sc.nextInt();
-        System.out.print("Enter percentage: ");
-        double percentage = sc.nextDouble();
+
+        // Consume leftover Enter key
+        sc.nextLine();
+
+        System.out.print("Enter CustomerAddress: ");
+        String address = sc.nextLine();
 
         System.out.println("--- Student Details ---");
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
-        System.out.println("Percentage: " + percentage);
-        sc.close();
+        System.out.println("Address: " + address);
+
+
+
+
+        // Assigning Values
+        /* student.studentName = "Rahul";
+        student.studentAge = 22;
+        student.studentEmail = "rahul@gmail.com";
+        student.studentCity = "Mumbai"; */
+
+        // Taking User Input
+       System.out.print("Enter Your Name: ");
+        student.studentName = sc.nextLine();
+
+        System.out.print("Enter Your Age: ");
+        student.studentAge = sc.nextInt();
+        sc.nextLine();
+
+        System.out.print("Enter Your Email: ");
+        student.studentEmail = sc.nextLine();
+
+        System.out.print("Enter Your City: ");
+        student.studentCity = sc.nextLine();
+
+
+        // Calling Method
+        student.displayUserDetails();
+
+
     }
