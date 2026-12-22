@@ -43,4 +43,14 @@ pipeline {
             echo 'Pipeline Failed!'
         }
     }
+
+    stage('Archive') {
+        steps {
+            echo 'Archiving JAR Artifact'
+
+            archiveArtifacts artifacts: 'JavaApplication.jar',
+                    fingerprint: true
+        }
+    }
+
 }
