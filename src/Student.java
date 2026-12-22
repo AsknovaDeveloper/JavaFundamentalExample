@@ -16,7 +16,4 @@ public class Student
             System.out.println("Email : " + studentEmail);
             System.out.println("City  : " + studentCity);
         }
-
-
-
 }
