@@ -1,7 +1,13 @@
+import java.util.Scanner;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    // student details program module 2
+public class Main {
+
+    public static void main(String[] args)
+    {
+
+        // student details program module 2
 
         Scanner sc = new Scanner(System.in);
 
@@ -25,8 +31,6 @@ void main() {
         System.out.println("Address: " + address); */
 
 
-
-
         // Assigning Values
         /* student.studentName = "Rahul";
         student.studentAge = 22;
@@ -34,7 +38,7 @@ void main() {
         student.studentCity = "Mumbai"; */
 
         // Taking User Input
-       System.out.print("Enter Your Name: ");
+        System.out.print("Enter Your Name: ");
         student.studentName = sc.nextLine();
 
         System.out.print("Enter Your Age: ");
@@ -53,3 +57,4 @@ void main() {
 
 
     }
+}
