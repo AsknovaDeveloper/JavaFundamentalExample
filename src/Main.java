@@ -38,18 +38,11 @@ public class Main {
         student.studentCity = "Mumbai"; */
 
         // Taking User Input
-        System.out.print("Enter Your Name: ");
-        student.studentName = sc.nextLine();
+        System.out.print("Enter Your Name: "+student.studentName);
+        System.out.print("Enter Your Age: "+student.studentAge);
+        System.out.print("Enter Your Email: "+student.studentEmail);
+        System.out.print("Enter Your City: "+student.studentCity);
 
-        System.out.print("Enter Your Age: ");
-        student.studentAge = sc.nextInt();
-        sc.nextLine();
-
-        System.out.print("Enter Your Email: ");
-        student.studentEmail = sc.nextLine();
-
-        System.out.print("Enter Your City: ");
-        student.studentCity = sc.nextLine();
 
 
         // Calling Method
