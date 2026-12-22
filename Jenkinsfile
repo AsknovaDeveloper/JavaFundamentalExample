@@ -29,7 +29,17 @@ pipeline {
 
                 bat '''
                     jar cfe JavaApplication.jar Main -C out .
+                    if errorlevel 1 exit /b 1
                 '''
+            }
+        }
+
+        stage('Archive') {
+            steps {
+                echo 'Archiving JAR Artifact'
+
+                archiveArtifacts artifacts: 'JavaApplication.jar',
+                        fingerprint: true
             }
         }
     }
@@ -43,14 +53,4 @@ pipeline {
             echo 'Pipeline Failed!'
         }
     }
-
-    stage('Archive') {
-        steps {
-            echo 'Archiving JAR Artifact'
-
-            archiveArtifacts artifacts: 'JavaApplication.jar',
-                    fingerprint: true
-        }
-    }
-
 }
