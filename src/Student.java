@@ -5,6 +5,7 @@ public class Student
         int studentAge;
         String studentEmail;
         String studentCity;
+        int number ;
 
         // Method to display user details
         public void displayUserDetails() {
